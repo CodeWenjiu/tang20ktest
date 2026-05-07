@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+
+# Direnv
+.direnv/
+
+# Nix
+result
+result-*
+
+# Editor
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
